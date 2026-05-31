@@ -1,0 +1,415 @@
+/* ==================== Reset & Base Layouts ==================== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg-darkest);
+  color: var(--color-text-primary);
+  font-family: var(--font-secondary);
+  overflow-x: hidden;
+  position: relative;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Sections */
+section {
+  position: relative;
+  padding: 120px 0;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--color-bg-darkest);
+}
+
+/* Background Glow Effects */
+.glow-bg-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.15;
+  transition: all var(--transition-slow);
+}
+
+.glow-bg-blob-purple {
+  background: var(--color-accent-purple);
+  width: 400px;
+  height: 400px;
+}
+
+.glow-bg-blob-cyan {
+  background: var(--color-accent-cyan);
+  width: 350px;
+  height: 350px;
+}
+
+.glow-bg-blob-pink {
+  background: var(--color-accent-pink);
+  width: 300px;
+  height: 300px;
+}
+
+/* ==================== Hero Section Layout ==================== */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-bg-darkest);
+  z-index: 5;
+  padding: 140px 0 100px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 40px;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+}
+
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 10;
+}
+
+.hero-right {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-portrait-container {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+  padding: 8px;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.3) 0%, rgba(6, 182, 212, 0.3) 100%);
+  box-shadow: var(--glow-purple), var(--glow-cyan);
+  animation: floatCard 6s ease-in-out infinite alternate;
+}
+
+.hero-portrait-container::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-lg);
+  padding: 2px;
+  background: var(--gradient-primary);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.hero-portrait-inner {
+  width: 100%;
+  height: 100%;
+  background: var(--color-bg-dark);
+  border-radius: calc(var(--radius-lg) - 6px);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-portrait-inner img {
+  width: 105%;
+  height: 105%;
+  object-fit: cover;
+  opacity: 0.85;
+  transition: scale var(--transition-smooth), opacity var(--transition-smooth);
+}
+
+.hero-portrait-container:hover .hero-portrait-inner img {
+  scale: 1.05;
+  opacity: 1;
+}
+
+/* ==================== About Section Layout ==================== */
+.about {
+  background: linear-gradient(180deg, var(--color-bg-darkest) 0%, var(--color-bg-dark) 100%);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* Specialties / Core Focus Grid */
+.specialties-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 60px;
+}
+
+/* ==================== Skills Section Layout ==================== */
+.skills {
+  background-color: var(--color-bg-darkest);
+}
+
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.skills-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 15px;
+}
+
+.skills-tools-group {
+  grid-column: span 3;
+  margin-top: 20px;
+}
+
+.skills-tools-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+/* ==================== Projects Section Layout ==================== */
+.portfolio {
+  background: linear-gradient(180deg, var(--color-bg-dark) 0%, var(--color-bg-darkest) 100%);
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+  transition: all var(--transition-smooth);
+}
+
+/* ==================== Certifications & Achievements Layout ==================== */
+.certifications {
+  background-color: var(--color-bg-darkest);
+}
+
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+/* ==================== Experience & Journey Layout ==================== */
+.experience {
+  background: linear-gradient(180deg, var(--color-bg-darkest) 0%, var(--color-bg-dark) 100%);
+}
+
+.timeline-container {
+  max-width: 900px;
+  margin: 60px auto 0;
+  position: relative;
+  padding-left: 40px;
+}
+
+.timeline-container::before {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--color-accent-purple) 0%, var(--color-accent-cyan) 50%, var(--color-accent-pink) 100%);
+}
+
+/* ==================== Contact Section Layout ==================== */
+.contact {
+  background-color: var(--color-bg-darkest);
+  position: relative;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 60px;
+  margin-top: 50px;
+  align-items: flex-start;
+}
+
+.contact-info-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.contact-form-container {
+  width: 100%;
+}
+
+/* ==================== Footer Layout ==================== */
+footer {
+  background-color: var(--color-bg-dark);
+  border-top: var(--border-glass);
+  padding: 60px 0 40px;
+  position: relative;
+  z-index: 10;
+}
+
+.footer-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  text-align: center;
+}
+
+/* ==================== Keyframes Animations ==================== */
+@keyframes floatCard {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  100% {
+    transform: translateY(-12px) rotate(1deg);
+  }
+}
+
+/* ==================== Responsiveness (Media Queries) ==================== */
+@media (max-width: 1200px) {
+  .skills-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .skills-tools-group {
+    grid-column: span 2;
+  }
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .certs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  section {
+    padding: 90px 0;
+  }
+  
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 50px;
+  }
+  
+  .hero-left {
+    align-items: center;
+  }
+  
+  .hero-right {
+    order: -1; /* Display photo at the top on tablets/mobile */
+  }
+  
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .specialties-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+  
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 80px 0;
+  }
+  
+  .skills-container {
+    grid-template-columns: 1fr;
+  }
+  .skills-tools-group {
+    grid-column: span 1;
+  }
+  
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .certs-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .specialties-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .timeline-container {
+    padding-left: 30px;
+  }
+  
+  .timeline-container::before {
+    left: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  section {
+    padding: 60px 0;
+  }
+  
+  .container {
+    padding: 0 16px;
+  }
+  
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .hero-portrait-container {
+    max-width: 280px;
+  }
+}

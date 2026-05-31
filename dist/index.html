@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harish T | AI & ML Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Harish T - AI/ML Engineer, Generative AI Developer & Computer Vision Engineer. Building intelligent systems and scalable ML pipelines.">
+  
+  <!-- Stylesheets -->
+  <script type="module" crossorigin src="./assets/index-DKWgoF7w.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D9iRYBeb.css">
+</head>
+<body>
+
+  <!-- AI-Themed Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-logo">HARISH_T.AI</div>
+    <div class="loader-bar-wrap">
+      <div class="loader-bar" id="loader-progress"></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress"></div>
+
+  <!-- Custom Cursor Glow Effect -->
+  <div class="cursor-glow" id="cursor-glow"></div>
+
+  <!-- Header Navigation -->
+  <header class="header-nav" id="main-nav">
+    <div class="logo">
+      <a href="#home" class="logo-text">HR7.AI</a>
+    </div>
+    <nav>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#journey" class="nav-link">Journey</a></li>
+        <li><a href="#contact" class="nav-link btn-nav-contact">Contact Me</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-toggle" id="mobile-menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <!-- Particle Canvas background -->
+    <canvas id="particles-canvas"></canvas>
+    
+    <!-- Background Glow Blobs -->
+    <div class="glow-bg-blob glow-bg-blob-purple" style="top: 15%; left: 10%;"></div>
+    <div class="glow-bg-blob glow-bg-blob-cyan" style="bottom: 10%; right: 15%;"></div>
+    
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-left reveal">
+          <div class="hero-greeting">System.ready() // Aspiring AI/ML Engineer</div>
+          <h1 class="hero-title">
+            Hi, I'm <br>
+            <span class="hero-name-gradient">Harish T</span>
+          </h1>
+          
+          <div class="hero-rotating-wrap">
+            <span class="hero-rotating-text" id="typing-text">AI/ML Engineer</span>
+          </div>
+          
+          <p class="hero-tagline">
+            Building intelligent systems powered by AI, Retrieval-Augmented Generation (RAG), computer vision, and scalable machine learning pipelines.
+          </p>
+          
+          <div class="hero-cta">
+            <a href="#projects" class="btn-primary">
+              <span>View Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#contact" class="btn-secondary">Contact Me</a>
+            <a href="#" class="btn-outline" download>
+              <span>Download Resume</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            </a>
+          </div>
+          
+          <div class="hero-socials">
+            <a href="https://github.com/harishraghavhr7" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.523-10-10-10z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/harishraghavhr7/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a href="mailto:harishthirunavukkarasu27@gmail.com" class="social-icon-btn" aria-label="Email">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="hero-right reveal">
+          <div class="hero-portrait-container">
+            <div class="hero-portrait-inner">
+              <img src="./assets/hero-portrait-C4P-YZBP.png" alt="Harish T AI Portrait">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section class="about" id="about">
+    <div class="glow-bg-blob glow-bg-blob-purple" style="bottom: 10%; left: -10%;"></div>
+    
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Developer Profile</span>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="section-desc">Get to know the engineer behind the pipelines, systems, and intelligence modules.</p>
+      </div>
+      
+      <div class="about-grid">
+        <div class="about-content reveal">
+          <h3>Pioneering Intelligent Systems</h3>
+          <p>
+            I am an aspiring AI/ML Engineer dedicated to engineering intelligent software systems, Retrieval-Augmented Generation (RAG) applications, neural computer vision solutions, NLP classifiers, and automated backend AI workflows.
+          </p>
+          <p>
+            Driven by a strong hands-on learning mindset, I thrive on translating theoretical machine learning concepts into practical, working software products. I am passionate about scalable AI system designs, efficient API deployment, and continuous technical growth.
+          </p>
+          
+          <div class="about-features">
+            <div class="about-feature-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Generative AI & LLM Integration (LangChain, FAISS, Embeddings)</span>
+            </div>
+            <div class="about-feature-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Computer Vision Pipelines (YOLO, OpenCV, Image Segmentation)</span>
+            </div>
+            <div class="about-feature-item">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span>Full-Stack AI Backend (FastAPI, Python APIs, Databases)</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-stats reveal">
+          <div class="stat-box">
+            <div class="stat-number" id="stat-projects">0</div>
+            <div class="stat-label">AI Projects Built</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number" id="stat-hackathons">0</div>
+            <div class="stat-label">Hackathons</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number" id="stat-certs">0</div>
+            <div class="stat-label">Certifications</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number" id="stat-hours">99</div>
+            <div class="stat-label">Learning Loop</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Core Specialties Cards -->
+      <div class="specialties-grid">
+        <div class="specialty-card glass-card reveal">
+          <div class="specialty-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          </div>
+          <h3 class="specialty-title">Generative AI & RAG</h3>
+          <p class="specialty-desc">
+            Designing contextual retrieval architectures, embedding chunking pipelines, and building conversational agents with memory storage and vector databases like FAISS.
+          </p>
+        </div>
+        
+        <div class="specialty-card glass-card reveal">
+          <div class="specialty-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.25z"/></svg>
+          </div>
+          <h3 class="specialty-title">Computer Vision</h3>
+          <p class="specialty-desc">
+            Implementing real-time object detection models, crop-weed instance segmentation, handwritten text OCR systems, and visual data annotations.
+          </p>
+        </div>
+        
+        <div class="specialty-card glass-card reveal">
+          <div class="specialty-icon">
+            <svg viewBox="0 0 24 24"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
+          </div>
+          <h3 class="specialty-title">Backend AI Engineering</h3>
+          <p class="specialty-desc">
+            Structuring modular REST APIs in FastAPI, containerizing neural services with Docker, and setting up workflows for deployment on Vercel and AWS basics.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <div class="glow-bg-blob glow-bg-blob-cyan" style="top: 25%; right: -10%;"></div>
+    
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Stack Capabilities</span>
+        <h2 class="section-title">Skills & <span>Technologies</span></h2>
+        <p class="section-desc">Categorized software engines, ML frameworks, APIs, and tools that I write code with.</p>
+      </div>
+      
+      <div class="skills-container">
+        <!-- Programming Category -->
+        <div class="skills-group glass-card reveal">
+          <h3 class="skills-subtitle">Programming</h3>
+          <div class="skills-grid">
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#3776ab"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm2.5 13.5h-5v-1h5v1zm0-3.5h-5v-1h5v1zm0-3.5h-5v-1h5v1z"/></svg></div>
+              <span class="skill-name">Python</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#00758f"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3 13H9v-1h6v1zm0-3H9v-1h6v1zm0-3H9V8h6v1z"/></svg></div>
+              <span class="skill-name">SQL</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#f7df1e"><path d="M0 0h24v24H0V0zm19.5 17.5c0-1.1-.9-2-2-2s-2 .9-2 2 .9 2 2 2 2-.9 2-2zM12 17.5c0-1.1-.9-2-2-2s-2 .9-2 2 .9 2 2 2 2-.9 2-2z"/></svg></div>
+              <span class="skill-name">JavaScript</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#e34f26"><path d="M1.5 0h21l-1.9 21.2L12 24l-8.6-2.8L1.5 0zm17.3 6.2H7.9l.3 3.4h10.4l-.4 4.5-3.8 1.2-3.8-1.2-.2-2.7H7.1l.4 5.3 4.5 1.5 4.5-1.5.8-9.3v-4.7z"/></svg></div>
+              <span class="skill-name">HTML5</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#1572b6"><path d="M1.5 0h21l-1.9 21.2L12 24l-8.6-2.8L1.5 0zm17.2 6.2H7.2l.4 4.5h10.4l-.4 4.5-3.8 1.2-3.8-1.2-.2-2.7H7.1l.4 5.3 4.5 1.5 4.5-1.5.8-9.3v-4.7z"/></svg></div>
+              <span class="skill-name">CSS3</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- AI/ML Category -->
+        <div class="skills-group glass-card reveal">
+          <h3 class="skills-subtitle">AI & ML</h3>
+          <div class="skills-grid">
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#f8991d"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 13h-2v-4h2v4zm0-6h-2V7h2v2z"/></svg></div>
+              <span class="skill-name">Scikit-learn</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#ee4c2c"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg></div>
+              <span class="skill-name">PyTorch</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#ff6f00"><path d="M12 2c5.52 0 10 4.48 10 10s-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2z"/></svg></div>
+              <span class="skill-name">TensorFlow</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#00b0ff"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg></div>
+              <span class="skill-name">OpenCV</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#4caf50"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg></div>
+              <span class="skill-name">YOLO</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#013243"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg></div>
+              <span class="skill-name">HuggingFace</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#013243"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg></div>
+              <span class="skill-name">NumPy</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#150458"><path d="M12 2c5.52 0 10 4.48 10 10s-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2z"/></svg></div>
+              <span class="skill-name">Pandas</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Generative AI Category -->
+        <div class="skills-group glass-card reveal">
+          <h3 class="skills-subtitle">Generative AI</h3>
+          <div class="skills-grid">
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#19c37d"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg></div>
+              <span class="skill-name">LangChain</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#3178c6"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg></div>
+              <span class="skill-name">RAG Pipelines</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#8a2be2"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg></div>
+              <span class="skill-name">FAISS Vector</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#06b6d4"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg></div>
+              <span class="skill-name">Embeddings</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#e91e63"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg></div>
+              <span class="skill-name">Prompt Eng.</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#9c27b0"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg></div>
+              <span class="skill-name">LLM Apps</span>
+            </div>
+            <div class="skill-tech-card">
+              <div class="skill-icon-wrap"><svg viewBox="0 0 24 24" fill="#4285f4"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg></div>
+              <span class="skill-name">Gemini API</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Tools, Deployment & Backend Category (Unified Tools view) -->
+        <div class="skills-tools-group glass-card reveal">
+          <h3 class="skills-subtitle">Backend, DevOps & Developer Tools</h3>
+          <div class="skills-tools-grid">
+            <span class="tool-badge">FastAPI</span>
+            <span class="tool-badge">Flask</span>
+            <span class="tool-badge">REST APIs</span>
+            <span class="tool-badge">Docker</span>
+            <span class="tool-badge">GitHub</span>
+            <span class="tool-badge">Vercel</span>
+            <span class="tool-badge">AWS Basics</span>
+            <span class="tool-badge">Nginx</span>
+            <span class="tool-badge">VS Code</span>
+            <span class="tool-badge">Google Colab</span>
+            <span class="tool-badge">Jupyter Notebook</span>
+            <span class="tool-badge">Roboflow</span>
+            <span class="tool-badge">Postman</span>
+            <span class="tool-badge">Figma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="portfolio" id="projects">
+    <div class="glow-bg-blob glow-bg-blob-purple" style="top: 10%; left: -5%;"></div>
+    
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">My Work</span>
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <p class="section-desc">Explore practical applications I designed targeting Generative AI, Retrieval Models, Computer Vision, and OCR parsing.</p>
+      </div>
+      
+      <!-- Filter tab navigation -->
+      <div class="portfolio-filter-nav reveal">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="rag">RAG / GenAI</button>
+        <button class="filter-btn" data-filter="cv">Computer Vision</button>
+        <button class="filter-btn" data-filter="nlp">NLP / APIs</button>
+      </div>
+      
+      <!-- Projects Grid -->
+      <div class="portfolio-grid">
+        
+        <!-- Project 1: RAG-BOOK -->
+        <div class="project-card glass-card reveal" data-category="rag">
+          <div class="project-card-image">
+            <img src="./assets/project-hex-Dyy_qvkZ.png" alt="RAG-BOOK Visualization">
+          </div>
+          <div class="project-card-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">LangChain</span>
+            <span class="project-tag">FAISS</span>
+            <span class="project-tag">LLM APIs</span>
+          </div>
+          <h3 class="project-card-title">RAG-BOOK</h3>
+          <p class="project-card-desc">
+            An intelligent Retrieval-Augmented Generation system that converts complete books into semantic embeddings for context-aware question answering.
+          </p>
+          <ul class="project-features-list">
+            <li class="project-feature-li">Semantic text chunking</li>
+            <li class="project-feature-li">Vector embedding pipelines</li>
+            <li class="project-feature-li">Top-K contextual retrieval</li>
+            <li class="project-feature-li">Structured lesson summaries</li>
+          </ul>
+          <div class="project-card-links">
+            <a href="https://github.com/harishraghavhr7" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-primary">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.523-10-10-10z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <button class="btn-project btn-project-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              <span>Live Demo</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 2: RANT-RAG -->
+        <div class="project-card glass-card reveal" data-category="rag">
+          <div class="project-card-image">
+            <img src="./assets/project-ring-BhIAdlTS.png" alt="RANT-RAG Visualization">
+          </div>
+          <div class="project-card-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">LangChain</span>
+            <span class="project-tag">FAISS</span>
+            <span class="project-tag">NLP</span>
+          </div>
+          <h3 class="project-card-title">RANT-RAG</h3>
+          <p class="project-card-desc">
+            A specialized RAG-based journaling and memory indexer where user chats are summarized, mapped as embeddings, and fetched for personalized contextual dialogue.
+          </p>
+          <ul class="project-features-list">
+            <li class="project-feature-li">Conversational memory buffer</li>
+            <li class="project-feature-li">Long-term semantic storage</li>
+            <li class="project-feature-li">Personalized retrieval loops</li>
+            <li class="project-feature-li">AI journal summarization</li>
+          </ul>
+          <div class="project-card-links">
+            <a href="https://github.com/harishraghavhr7" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-primary">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.523-10-10-10z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <button class="btn-project btn-project-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              <span>Live Demo</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 3: Crop-Weed Segmentation -->
+        <div class="project-card glass-card reveal" data-category="cv">
+          <div class="project-card-image">
+            <img src="./assets/project-car-DezdfSnA.png" alt="Crop-Weed Segmentation">
+          </div>
+          <div class="project-card-tags">
+            <span class="project-tag">YOLO</span>
+            <span class="project-tag">OpenCV</span>
+            <span class="project-tag">Python</span>
+            <span class="project-tag">Roboflow</span>
+          </div>
+          <h3 class="project-card-title">Crop-Weed Segmentation</h3>
+          <p class="project-card-desc">
+            A high-accuracy computer vision application for automated crop and weed segmentation using YOLO and robust image annotation datasets.
+          </p>
+          <ul class="project-features-list">
+            <li class="project-feature-li">Weed object localization</li>
+            <li class="project-feature-li">Custom mask segmentation</li>
+            <li class="project-feature-li">Agricultural AI pipeline</li>
+            <li class="project-feature-li">Real-time inferencing script</li>
+          </ul>
+          <div class="project-card-links">
+            <a href="https://github.com/harishraghavhr7" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-primary">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.523-10-10-10z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <button class="btn-project btn-project-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              <span>Live Demo</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 4: Expense Tracker OCR System -->
+        <div class="project-card glass-card reveal" data-category="cv">
+          <div class="project-card-image">
+            <img src="./assets/project-hex-Dyy_qvkZ.png" alt="Expense OCR Tracker">
+          </div>
+          <div class="project-card-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">OCR Engine</span>
+            <span class="project-tag">Database</span>
+            <span class="project-tag">Visualization</span>
+          </div>
+          <h3 class="project-card-title">Expense Tracker OCR</h3>
+          <p class="project-card-desc">
+            An OCR-based financial management system capable of extracting structured receipt details and logging expense statistics to a visual dashboard.
+          </p>
+          <ul class="project-features-list">
+            <li class="project-feature-li">Automatic entity extraction</li>
+            <li class="project-feature-li">Intelligent categorization</li>
+            <li class="project-feature-li">Handwritten canvas input</li>
+            <li class="project-feature-li">Analytics dashboard graphs</li>
+          </ul>
+          <div class="project-card-links">
+            <a href="https://github.com/harishraghavhr7" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-primary">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.523-10-10-10z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <button class="btn-project btn-project-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              <span>Live Demo</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Project 5: Ecommerce Support Chatbot -->
+        <div class="project-card glass-card reveal" data-category="nlp">
+          <div class="project-card-image">
+            <img src="./assets/project-ring-BhIAdlTS.png" alt="Ecommerce Chatbot">
+          </div>
+          <div class="project-card-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">NLP</span>
+            <span class="project-tag">LangChain</span>
+            <span class="project-tag">APIs</span>
+          </div>
+          <h3 class="project-card-title">Ecommerce Support Chatbot</h3>
+          <p class="project-card-desc">
+            An intelligent customer support bot capable of identifying query intents, classifying routing triggers, and automating refund/cancellation tasks.
+          </p>
+          <ul class="project-features-list">
+            <li class="project-feature-li">Intent query classification</li>
+            <li class="project-feature-li">Entity parsing & orders</li>
+            <li class="project-feature-li">Workflow automation paths</li>
+            <li class="project-feature-li">Flexible API fallback loops</li>
+          </ul>
+          <div class="project-card-links">
+            <a href="https://github.com/harishraghavhr7" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-primary">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.523-10-10-10z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <button class="btn-project btn-project-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              <span>Live Demo</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications & Achievements Section -->
+  <section class="certifications" id="certifications">
+    <div class="glow-bg-blob glow-bg-blob-cyan" style="bottom: 10%; right: -5%;"></div>
+    
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Credentials</span>
+        <h2 class="section-title">Certifications & <span>Achievements</span></h2>
+        <p class="section-desc">Academic accreditations, verified course credentials, and global hackathon track-records.</p>
+      </div>
+      
+      <div class="certs-grid">
+        
+        <!-- Cert 1: NPTEL -->
+        <div class="cert-card glass-card reveal">
+          <div class="cert-badge-wrap">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.25z"/></svg>
+          </div>
+          <h3 class="cert-title">Data Analytics with Python</h3>
+          <p class="cert-issuer">NPTEL Certification</p>
+          <p class="cert-desc">
+            Rigorous examination covering statistical modeling, Python data structures, regressions, plotting, and quantitative insights.
+          </p>
+        </div>
+        
+        <!-- Cert 2: DeepLearning.AI -->
+        <div class="cert-card glass-card reveal">
+          <div class="cert-badge-wrap">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.25z"/></svg>
+          </div>
+          <h3 class="cert-title">DeepLearning.AI Certificate</h3>
+          <p class="cert-issuer">Coursera</p>
+          <p class="cert-desc">
+            Hands-on learning of deep neural architectures, hyperparameter tuning, structuring ML products, and neural convolutional networks.
+          </p>
+        </div>
+
+        <!-- Achievement: Amazon ML Challenge -->
+        <div class="cert-card glass-card reveal">
+          <div class="cert-badge-wrap">
+            <svg viewBox="0 0 24 24"><path d="M12 2c5.52 0 10 4.48 10 10s-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2zm1 10h3l-4-4-4 4h3v4h2v-4z"/></svg>
+          </div>
+          <h3 class="cert-title">Amazon ML Challenge 2025</h3>
+          <p class="cert-issuer">Hackathon Participant</p>
+          <p class="cert-desc">
+            Designed predictive features to classify high-dimensional metadata patterns under rigid computing time limits.
+          </p>
+          <div class="hackathon-stats-grid">
+            <div class="hackathon-stat">
+              <div class="hackathon-stat-val">#456</div>
+              <div class="hackathon-stat-lbl">Day 2 Peak</div>
+            </div>
+            <div class="hackathon-stat">
+              <div class="hackathon-stat-val">Top 12%</div>
+              <div class="hackathon-stat-lbl">Final Rank</div>
+            </div>
+            <div class="hackathon-stat">
+              <div class="hackathon-stat-val">8500+</div>
+              <div class="hackathon-stat-lbl">Teams</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience / Learning Journey Section -->
+  <section class="experience" id="journey">
+    <div class="glow-bg-blob glow-bg-blob-purple" style="top: 15%; left: -8%;"></div>
+    
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Progression</span>
+        <h2 class="section-title">Experience & <span>Learning Journey</span></h2>
+        <p class="section-desc">My chronological pathway, evolving from math and simple regressions to complex AI orchestrations.</p>
+      </div>
+      
+      <div class="timeline-container">
+        
+        <!-- Step 1 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <h3 class="timeline-title">AI & ML Foundations</h3>
+              <span class="timeline-year">Stage 1</span>
+            </div>
+            <p class="timeline-desc">
+              Began hands-on coding in Python, studying statistics, linear algebra, numerical regressions, and supervised classification algorithms using Scikit-learn.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Deep Learning & CV Experimentation</h3>
+              <span class="timeline-year">Stage 2</span>
+            </div>
+            <p class="timeline-desc">
+              Ventured into computer vision and neural systems. Annotated image data on Roboflow and compiled object detection and weed segmentation engines using OpenCV, YOLO, and PyTorch.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Generative AI & RAG Pipeline Orchestrations</h3>
+              <span class="timeline-year">Stage 3</span>
+            </div>
+            <p class="timeline-desc">
+              Designed context-rich query systems. Connected LangChain abstractions, mapped semantic text segments as embeddings in FAISS, and integrated LLM APIs for automated knowledge retrieval.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Backend Architecture & API Systems</h3>
+              <span class="timeline-year">Stage 4</span>
+            </div>
+            <p class="timeline-desc">
+              Packaged machine learning models as production REST endpoints using FastAPI and Flask, ensuring clean model input validation and modular system structures.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <h3 class="timeline-title">Deployment, DevOps & Scalability</h3>
+              <span class="timeline-year">Stage 5</span>
+            </div>
+            <p class="timeline-desc">
+              Containerized local service states via Docker, deployed lightweight static apps to Vercel, and explored basic AWS cloud hosting components for scalable backend pipelines.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="glow-bg-blob glow-bg-blob-cyan" style="bottom: 10%; left: 15%;"></div>
+    
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Reach Out</span>
+        <h2 class="section-title">Let's Connect <span>Systems</span></h2>
+        <p class="section-desc">Have a project, a job opportunity, or just want to talk about neural networks? Send a message.</p>
+      </div>
+      
+      <div class="contact-grid">
+        <div class="contact-info-panel reveal">
+          <h3>Connection Info</h3>
+          <p>
+            I am always open to exploring collaborations, internships, startup opportunities, or code debugging chats. Use the details below or the contact form to sync channels.
+          </p>
+          
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </div>
+              <div class="contact-detail-text">
+                <h4>Direct Email</h4>
+                <p>harishthirunavukkarasu27@gmail.com</p>
+              </div>
+            </div>
+            
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.523-10-10-10z"/></svg>
+              </div>
+              <div class="contact-detail-text">
+                <h4>GitHub Channel</h4>
+                <p>github.com/harishraghavhr7</p>
+              </div>
+            </div>
+            
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </div>
+              <div class="contact-detail-text">
+                <h4>LinkedIn Channel</h4>
+                <p>linkedin.com/in/harishraghavhr7</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-form-container glass-card reveal">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" id="name" name="name" class="form-input" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <input type="email" id="email" name="email" class="form-input" placeholder="Your Email" required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="Subject" required>
+            </div>
+            
+            <div class="form-group">
+              <textarea id="message" name="message" class="form-input" placeholder="Your Message" required></textarea>
+            </div>
+            
+            <button type="submit" class="btn-submit">Initialize Connection</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="logo">
+          <span class="logo-text">HR7.AI</span>
+        </div>
+        
+        <p class="copyright">
+          &copy; 2026 Harish T. All Rights Reserved. Powered by AI and Scalable Design Systems.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <div class="back-to-top" id="scroll-to-top" aria-label="Back to Top">
+    <svg viewBox="0 0 24 24">
+      <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>
+    </svg>
+  </div>
+
+  <!-- Scripts -->
+</body>
+</html>
